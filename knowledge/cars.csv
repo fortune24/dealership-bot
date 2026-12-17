@@ -1,0 +1,7 @@
+make,model,year,price,mileage,color,transmission,condition,status
+Toyota,Camry,2018,"₦14,500,000","62,000 km",Black,Automatic,Tokunbo,available
+Toyota,Corolla,2017,"₦11,200,000","75,000 km",Silver,Automatic,Tokunbo,available
+Lexus,RX 350,2016,"₦22,000,000","88,000 km",White,Automatic,Tokunbo,available
+Honda,Accord,2019,"₦16,800,000","45,000 km",Grey,Automatic,Tokunbo,available
+Mercedes-Benz,GLK 350,2015,"₦13,900,000","95,000 km",Black,Automatic,Tokunbo,sold
+Toyota,Highlander,2020,"₦31,500,000","38,000 km",Blue,Automatic,Tokunbo,available
